@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIG Indomaret Baturaja</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</head>
+<body>
+
+<header<img src="images/logo-indomaret.png"
+class="logo">>
+<section class="hero">
+    <h2>Sistem Informasi Geografis Indomaret</h2>
+    <p>
+        Pemetaan Lokasi Indomaret di Baturaja
+        Kabupaten Ogan Komering Ulu
+    </p>
+</section>
+<h1>SIG Lokasi Indomaret Baturaja</h1>
+<p>Kabupaten Ogan Komering Ulu</p>
+</header>
+
+<div class="container">
+
+<div class="form-box">
+
+<h2>Tambah Lokasi</h2>
+
+<input type="text" id="nama" placeholder="Nama Indomaret">
+
+<input type="number" step="any" id="lat" placeholder="Latitude">
+
+<input type="number" step="any" id="lng" placeholder="Longitude">
+
+<button onclick="tambahData()">Tambah</button>
+
+</div>
+
+<div id="map"></div>
+
+</div>
+
+<div class="table-box">
+
+<h2>Data Lokasi</h2>
+
+<table>
+<thead>
+<tr>
+<th>No</th>
+<th>Nama</th>
+<th>Latitude</th>
+<th>Longitude</th>
+<th>Aksi</th>
+</tr>
+</thead>
+
+<tbody id="tabelData">
+</tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
